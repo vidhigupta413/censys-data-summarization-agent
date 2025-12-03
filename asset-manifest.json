@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/censys-data-summarization-agent/static/css/main.e7f75002.css",
+    "main.js": "/censys-data-summarization-agent/static/js/main.ea0ff04f.js",
+    "index.html": "/censys-data-summarization-agent/index.html",
+    "main.e7f75002.css.map": "/censys-data-summarization-agent/static/css/main.e7f75002.css.map",
+    "main.ea0ff04f.js.map": "/censys-data-summarization-agent/static/js/main.ea0ff04f.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e7f75002.css",
+    "static/js/main.ea0ff04f.js"
+  ]
+}
